@@ -1,0 +1,11 @@
+<div class="room-container">
+  <div class="room-card" *ngFor="let room of rooms$ | async">
+    <img [src]="room.image" alt="room image">
+
+    <h3>{{ room.fullName }}</h3>
+    <p>Price: {{ room.price }}$</p>
+    <p>Capacity: {{ room.capacity }} guests</p>
+
+    <button>Book Now</button>
+  </div>
+</div>
